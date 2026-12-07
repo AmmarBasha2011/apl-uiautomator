@@ -2,7 +2,7 @@
   "name": "uiautomator",
   "package": "uiautomator",
   "version": "1.0.0",
-  "title": "مكتبة uiautomator — مكتبة uiautomator للغة APL للغة APL",
+  "title": "مكتبة uiautomator للغة APL",
   "description": "مكتبة uiautomator للغة APL. كلمات عربية للغة APL تلف حزمة uiautomator.",
   "entry": "uiautomator_funcs.py",
   "license": "PSF-2.0",
