@@ -1,20 +1,20 @@
 {
-  "name": "uiautomator",
-  "package": "uiautomator",
-  "version": "1.0.0",
-  "title": "مكتبة uiautomator للغة APL",
-  "description": "مكتبة uiautomator للغة APL. كلمات عربية للغة APL تلف حزمة uiautomator.",
-  "entry": "uiautomator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uiautomator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uiautomator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uiautomator"
+ "name": "uiautomator",
+ "package": "uiautomator",
+ "version": "1.0.0",
+ "title": "مكتبة uiautomator للغة APL",
+ "description": "أتمتة واجهات أندرويد عبر ADB بأسماء عربية: الأجهزة والعناصر.",
+ "entry": "uiautomator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uiautomator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uiautomator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uiautomator"
 }
